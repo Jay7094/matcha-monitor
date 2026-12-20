@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-20T14:14:39Z",
+  "updated_at": "2026-12-20T18:37:00Z",
   "source": "CoinGecko",
   "prices": {
     "BTC": {
-      "price_usd": 46476,
-      "change_24h_pct": -1.69
+      "price_usd": 46721,
+      "change_24h_pct": -0.09
     },
     "ETH": {
-      "price_usd": 1538.64,
-      "change_24h_pct": -1.55
+      "price_usd": 1542.01,
+      "change_24h_pct": 0.19
     }
   }
 }
